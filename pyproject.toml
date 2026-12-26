@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "e164-phone-country-lookup"
+version = "1.0.0"
+description = "Offline E.164 phone number parser: country, ISO code, calling code, length check and E.164 output. Pure Python, no dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.8"
+authors = [{name = "blureshot"}]
+keywords = ["e164", "phone number", "phone validation", "country code", "itu", "csv", "offline"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Topic :: Communications :: Telephony",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/blureshot/e164-phone-country-lookup"
+Issues = "https://github.com/blureshot/e164-phone-country-lookup/issues"
+
+[project.scripts]
+e164-lookup = "e164_lookup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

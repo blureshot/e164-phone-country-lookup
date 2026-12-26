@@ -1,0 +1,8 @@
+e164-phone-country-lookup
+Copyright (c) 2026 BuildTM LLC. Code released under the MIT License (see LICENSE).
+
+The numbering plan tables in src/e164_lookup/_data.py (calling codes, number
+lengths, trunk and international prefixes, region patterns) are generated from
+the metadata of Google libphonenumber (https://github.com/google/libphonenumber),
+via the Python port "phonenumbers", which is distributed under the
+Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0
